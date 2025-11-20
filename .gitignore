@@ -1,0 +1,7 @@
+my_env/
+__pycache__/
+*.pkl
+*.zip
+*.png
+reports/charts/
+data/raw/UCI_Credit_Card.csv
